@@ -1,0 +1,5 @@
+**/webpack.config.js
+**/*.bundle.js
+**/node_modules
+verify.js
+verify-interpreter.js
